@@ -1,0 +1,1309 @@
+// As keys there should be used postfixes _label for 1-2 word labels and _text for provided texts.
+
+window.translations = {
+  text_label: 'Текст',
+  text_size_label: 'Размер текста',
+  font_pairings_label: 'Шрифтовые пары',
+  colors_label: 'Цвета',
+  your_colors_label: 'Ваши цвета',
+  color_presets_label: 'Цветовые палитры',
+  styles_label: 'Стили',
+  corner_radius_label: 'Радиус углов',
+  invite_label: 'Пригласить',
+  widgets_label: 'Виджеты',
+  settings_label: 'Настройки',
+  collapse_label: 'Свернуть',
+  expand_label: 'Развернуть',
+  website_settings_label: 'Настройки сайта',
+  general_label: 'Общие',
+  domain_label: 'Домен',
+  marketing_integrations_label: 'Интеграции для маркетинга',
+  cookies_label: 'Файлы cookies',
+  discard_label: 'Сбросить',
+  save_label: 'Сохранить',
+
+  show_cookie_consent_bar_label: 'Баннер с согласием на использование cookie',
+  show_cookie_consent_bar_tooltip_text:
+    'Баннер с согласием на использование cookie — это всплывающее окно, которое появляется на сайте при первом посещении сайта пользователем. Запросите разрешение на хранение данных посетителя в его браузере, когда он использует ваш сайт.',
+  cookie_button_text_label: 'Текст %s на кнопке',
+  accept_cookies_text: 'Принять Cookies',
+  cookie_consent_text_label: 'Текст согласия на использование %s',
+  site_uses_cookies_text:
+    'Данный веб-сайт использует файлы cookies, чтобы обеспечить наилучший опыт при посещении сайта.',
+  get_link_to_invite_contributor_label:
+    'Получите ссылку, чтобы пригласить еще одного редактора',
+  expiry_date_label: 'Дата истечения',
+  website_name_label: 'Название веб-сайта',
+  upload_label: 'Загрузить',
+  recommended_size_label: 'Рекомендованный размер',
+  format_label: 'формат',
+  format_tooltip_text:
+    'Фавикон отображается рядом с названием страницы на вкладках браузера. Добавление собственного фавикона сделает ваш сайт узнаваемым в браузере даже с множеством открытых вкладок или закладок.',
+  general_social_image_label: 'Изображение для соцсетей',
+  general_social_image_tooltip_text:
+    'Это изображение будет появляться в качестве основного, когда вы будете делиться своей страницей в социальных сетях.',
+  website_email_label: 'Эл. почта веб-сайта',
+  website_email_tooltip_text:
+    'Добавьте свой деловой адрес эл. почты, чтобы получать письма, отправленные через контактную форму.',
+  enter_your_email_label: 'Введите адрес эл. почты',
+  google_analytics_prop_id_label: 'ID ресурса Google analytics',
+  google_analytics_prop_id_tooltip_text:
+    'Google Analytics ID связывает ваш аккаунт с веб-сайтом, чтобы осуществить сбор данных. Найти свой %s можно в своем аккаунте Google Analytics',
+  enter_your_id_label: 'Введите свой ID',
+  google_adsense_id_label: 'ID Google AdSense',
+  google_adsense_id_tooltip_text:
+    'Google AdSense работает посредством подбора объявлений для вашего сайта на основе вашего контента и посетителей. Найдите свой Идентификатор издателя в разделе "Информация об аккаунте", поле "Идентификатор издателя".',
+  ads_txt_label: 'Ads.txt',
+  ads_txt_textarea_label: 'Введите контент своего %s',
+  ads_txt_tooltip_text:
+    'Ads.txt направлен на защиту рекламной площадки, размещенной на веб-сайте. Вы сами контролируете, каким компаниям рекламной индустрии разрешать продавать рекламу на своем сайте.',
+  get_link_to_invite_contributor_text:
+    'Привлеките редактора к процессу создания вашего сайта, для этого поделитесь с ним этой ссылкой. У всех, у кого есть эта ссылка, могут редактировать сайт и менять его дизайн.',
+  note_label: 'Примечание',
+  prev_link_has_expired_label: 'Срок действия вашей предыдущей ссылки истек',
+  link_has_expires_on_label: 'Срок действия вашей ссылки истечет',
+  get_link_to_invite_contributor_note:
+    '%s Ссылка не предоставляет доступ к публикации и настройкам домена.',
+  get_link_to_invite_contributor_note_tr1: 'Примечание:',
+  get_the_link_label: 'Получить ссылку',
+  messengers_label: 'Мессенджеры',
+  live_chats_label: 'Live-чаты',
+  position_on_website_label: 'Расположение на сайте',
+  left_label: 'Слева',
+  right_label: 'Справа',
+  connect_label: 'Подключить',
+  customize_label: 'Настроить',
+  enter_fb_messenger_link_label: 'Введите ссылку на Facebook Messenger',
+  enter_phone_number_label: 'Введите номер телефона',
+  enter_username_label: 'Введите имя пользователя',
+  provide_superior_service_label:
+    'Обеспечьте превосходное обслуживание клиентов с помощью одного из этих чатов',
+  enter_copied_code__or_enter_your_label:
+    'Введите скопированный код или введите свой',
+  connected_label: 'Подключено',
+  add_to_website_label: 'Добавить на сайт',
+  add_image_label: 'Добавить изображение',
+  name_label: 'Имя',
+  subtitle_label: 'Подзаголовок',
+  message_label: 'Сообщение',
+  button_text_label: 'Текст кнопки',
+  customize_chat_window_label: 'Настройте окно %s',
+  active_label: 'Активен',
+  remove_label: 'Убрать',
+  delete_label: 'Удалить',
+  copied_label: 'Скопировано',
+  use_free_domain_label: 'Воспользуйтесь бесплатным поддоменом',
+  use_free_domain_text:
+    'Опубликуйте свой сайт на бесплатном поддомене, предоставленном Renderforest',
+  enter_your_subdomain_label: 'Настройте свой поддомен',
+  enter_your_subdomain_tooltip_text:
+    'Домены со специальными символами (такими как å ü и ø) могут отображаться неправильно в некоторых браузерах',
+  enter_your_subdomain_text:
+    'Ваш сайт будет опубликован на бесплатном поддомене Renderforest.',
+  add_custom_domain_label: 'Добавить свой домен',
+  add_custom_domain_text:
+    'Сделайте свой сайт профессиональнее и позвольте пользователям легче его найти.',
+  enter_external_domain_or_choose_label:
+    'Введите свой внешний домен или выберите его из раздела',
+  enter_external_domain_or_choose_text:
+    '%s для полной активации и начала работы любого нового домена может потребоваться до %s.',
+  my_domains_label: 'Мои домены',
+  please_note_label: 'Обратите внимание:',
+  connect_label: 'Подключить',
+  learn_more_about_ssl_cert_label:
+    'Узнайте больше о подключении %s сертификата',
+  free_ssl_cert_tooltip_text:
+    'Добавление цифрового SSL-сертификата к вашему домену обеспечит аутентификацию сайта и позволит установить зашифрованное соединение.',
+  dns_details_label: 'Информация о %s',
+  dns_details_tooltip_text:
+    'Вы должны купить домен в регистре DNS, настроить его, затем написать здесь адрес, по которому будет доступен ваш сайт. Мы будем управлять созданием и продлением сертификатов вашего домена.',
+  dns_details_text:
+    '%s для активации любых изменений в %s, а также для начала распространения может потребоваться до %s.',
+  cname_label: 'CNAME',
+  hours: 'часов',
+  cname_tooltip_text:
+    'Некоторые DNS провайдеры не позволяют добавлять CNAME для домена корневого уровня. В таком случае попробуйте добавить адресную запись.',
+  record_label: 'Адресная запись',
+  configure_your_own_domain_label: 'Чтобы оформить свой собственный домен:',
+  sigin_your_domain_provider_label:
+    'Войдите в свой аккаунт провайдера домена и перейдите в настройки %s',
+  edit_your_dns_records_label: 'Отредактируйте свои DNS записи',
+  create_new_cname_record_label: 'Создайте новый CNAME для записи:',
+  type_label: 'Вид',
+  name_label: 'Название',
+  value_label: 'Значение',
+  save_your_changes_label: 'Сохраните изменения',
+  get_it_now_label: 'Получить',
+  need_help_label: 'Нужна помощь?',
+  copy_label: 'Скопировать',
+  upgrade_website_email_label:
+    'Повысьте план подписки, чтобы добавить эл. почту сайта',
+  upgrade_website_email_text: 'и получить доступ к другим функциям',
+  amateur_label: 'Amateur',
+
+  upgrade_to_power_text:
+    'Повысьте план подписки, чтобы вывести свой сайт на новый уровень',
+  upgrade_label: 'Повысить план',
+  monthly_label: 'В месяц',
+  yearly_label: 'В год',
+  premium_website_label: 'Премиум-сайт',
+  per_month_label: 'В месяц',
+  billed_annually_label: 'при оплате за год',
+  everything_in_premium_plus_label: 'Всё это доступно в Премиум-сайте, а также',
+  want_more_check_other_label: 'Нужно больше информации? Просмотрите другие %s',
+  sub_plans_label: 'планы подписки',
+  your_storage_will_be_added_to_active_subsb_label:
+    'Хранилище будет добавлено к вашему активному плану подписки, если таковой имеется.',
+  pro_label: 'Pro',
+  free_ssl_cert_label: 'Бесплатный SSL-сертификат',
+  free_ssl_cert_label_separated: '%s SSL-сертификат',
+  free_ssl_cert_label_separated_tr1: 'Бесплатный',
+  custom_domain_label: 'Подключение %s',
+  no_branded_footer_label: '%s футера с брендингом',
+  advanced_marketing_tools: '%s инструменты для маркетинга',
+  unlimited_collaborators_label: '%s редакторов',
+  hundred_plus_templates_label: '%s шаблонов',
+  unlimited_hd_videos: '%s видео в HD1080',
+  gb_storage_label: '%s хранилища*',
+  hq_logos_label: 'Логотипы %s',
+  hq_mockups_label: 'Мокапы %s',
+  unlimited_font_uploads: 'Загрузка %s',
+  gdpr_compliance: 'Соответствие %s',
+  unlimited_collaborators_label_tr1: 'Неограниченное количество',
+  hundred_plus_templates_label_tr1: '100+',
+  unlimited_hd_videos_tr1: 'Неограниченное количество',
+  gb_storage_label_tr1: 'ГБ',
+  hq_logos_label_tr1: 'высокого качества',
+  unlimited_font_uploads_tr1: 'неограниченного количества шрифтов',
+  custom_domain_label_tr1: '1 собственного домена',
+  no_branded_footer_label_tr1: 'Без',
+  advanced_marketing_tools_tr1: 'Продвинутые',
+  gdpr_compliance_tr1: 'GDPR',
+
+  one_custom_domain_label_tr1: '1 собственного домена',
+  one_custom_domain_label: 'подключение %s',
+  advanced_marketing_tools_label: '%s инструменты для маркетинга',
+  advanced_label: 'Продвинутые',
+  tools_label: 'инструменты',
+  templates_label: 'шаблоны',
+  hundred_templates_label: '%s шаблонов',
+  hundred_templates_label_tr1: '100+',
+  unlimited_label: 'Неограниченное',
+  unlimited_collaborators_label: '%s количество редакторов',
+  unlimited_font_label: 'Неограниченная',
+  unlimited_font_label_1: 'шрифтов',
+  storage_label: '%s хранилища*',
+  without_label: 'Без',
+  no_branded_footer_label: '%s футера с брендингом',
+  high_quality_logos_label: '%s логотипы',
+  high_quality_mockups_label: '%s мокапы',
+  high_quality_label: 'Качественные',
+  font_uploads_label: '%s загрузка %s',
+  premium_graphic_design_label: '%s-графические дизайны',
+  premium_graphic_design_label_tr1: 'Премиум',
+  videos_label: 'Видео в %s',
+  upgrade_to_add_label: 'Повысьте план подписки, чтобы добавить',
+
+  pages_label: 'Страницы',
+  reset_changes_disabled_text:
+    "Кнопка 'Сбросить изменения' восстановит опубликованный контент и настройки.",
+  preview_label: 'Предпросмотр',
+  publish_label: 'Опубликовать',
+  upgrade_label: 'Апгрейд',
+  my_projects_label: 'Мои проекты',
+  websites_label: 'Веб-сайты',
+  domains_label: 'Домен',
+  more_label: 'Подробнее',
+  connect_domain_label: 'Подключить домен',
+  help_and_support_label: 'Помощь & поддержка',
+  sign_out_label: 'Выйти',
+  sign_in_label: 'Войти',
+  choose_the_website_section_label:
+    'Выберите раздел сайта, который вы хотите сбросить',
+  choose_the_website_section_info_label:
+    'Сброс удалит последние изменения и восстановит содержание и настройки, опубликованные на',
+  reset_changes_label: 'Сбросить изменения',
+  agreement_label_label: 'Я понимаю, что не смогу отменить изменения',
+  reset_changes_empty_tooltip_text:
+    'Пожалуйста, выберите разделы сайта, которые вы хотите сбросить.',
+  agreement_required_text:
+    'Пожалуйста, отметьте галочку, если вы хотите продолжить.',
+  content_label: 'Контент',
+  reset_changes_content_description:
+    'Это приведет к сбросу текстового содержимого вашего сайта, стилей, цветов, шрифтов, медиафайлов и настроек страниц.',
+  settings_label: 'Настройки',
+  reset_changes_settings_description:
+    'Это приведет к сбросу общих настроек вашего сайта, маркетинговых интеграций и настроек файлов cookies.',
+  widget_settings_label: 'Настройки виджетов',
+  reset_changes_widget_settings_description:
+    'Это приведет к сбросу настроек чата и онлайн-чата вашего сайта.',
+  background_label: 'Фон',
+  replace_label: 'Заменить',
+  add_logo_label: 'Добавить логотип',
+  add_link_label: 'Добавить ссылку',
+  component_label: 'Компонент',
+  pages_settings_label: 'Настройки страницы',
+  your_pages_label: 'Ваши страницы',
+  page_meta_data_label: 'Метаданные страницы',
+  meta_title_tag_label: 'Мета-тег заголовка',
+  your_page_title_placeholder: 'Заголовок вашей страницы',
+  your_page_title_tooltip_text:
+    'Заголовок вашей страницы будет отображаться в верхней части окна браузера и на страницах результатов поисковых систем.',
+  meta_description_label: 'Мета-описание',
+  meta_description_tooltip_text:
+    'Мета-описание - это краткое описание вашей страницы, которое помогает поисковым системам лучше понять, о чем она. Оно может появиться в поисковых результатах вместе с заголовком вашей страницы.',
+  meta_keywords_label: 'Мета ключевые слова',
+  meta_keywords_placeholder_label:
+    'Например, сайт, адаптивный, лендинг, дизайн',
+  meta_keywords_tooltip_text:
+    'Ключевые слова помогают поисковым системам понять тему вашей страницы и соотнести ее с конкретными поисковыми запросами.',
+  unlock_more_seo_features_label: 'Расширенный SEO функционал',
+  unlock_label: 'Апгрейд',
+  enjoy_other_benefits_label: 'и другим полезным функциям',
+  add_new: 'Добавить новый',
+  back_to_editing_label: 'Вернуться к редактированию',
+  preview_in_new_tab_label: 'Предпросмотр в новой вкладке',
+  explore_editing_label: 'Просмотр редактирования',
+  explore_components_label: 'Просмотр компонентов',
+  website_status_label: 'Статус сайта',
+  share_label: 'Поделиться',
+  buy_domain_label: 'Купить домен',
+  last_published_on_label: 'Последняя публикация %s',
+  want_to_go_offline_label: 'Хотите сменить статус на офлайн?',
+  want_to_go_offline_description:
+    'Подключите собственный домен, чтобы вывести свой сайт на новый уровень и легко контролировать видимость своего сайта.',
+  reset_changes_tooltip:
+    'Сброшенные изменения будут доступны после публикации.',
+  color_modes_label: 'Цветовой режим',
+  background_image_label: 'Фоновое изображение',
+  delete_image_label: 'Удалить изображение',
+  component_image_label: 'Изображение компонента',
+  replace_image_label: 'Заменить изображение',
+  background_video_label: 'Фоновое видео',
+  move_down_label: 'Сместить вниз',
+  move_up_label: 'Сместить наверх',
+  dark_mode_label: 'Темная тема',
+  light_mode_label: 'Светлая тема',
+  extra_light_mode_label: 'Очень светлая тема',
+  adjust_transparency_label: 'Регулирование прозрачности',
+  flip_label: 'Отразить',
+  duplicate_label: 'Дублировать',
+  component_actions_label: 'Действие компонентов',
+  uploading_label: 'Загрузка',
+  default_label: 'По умолчанию',
+  new_link_label: 'Новая ссылка',
+  logo_style_label: 'Стиль логотипа',
+  selected_label: 'Выбранный',
+  get_started_label: 'Начать',
+  learn_more_label: 'Узнать больше',
+  highlight_label: 'Выделить',
+  mockup_color_label: 'Цвет мокапа',
+  choose_location_label: 'Выберите расположение',
+  center_align_label: 'Выравнивание по центру',
+  left_align_label: 'Выравнивание по левому краю',
+  right_align_label: 'Выравнивание по правому краю',
+  send_label: 'Отправить',
+  add_social_link_label: 'Добавить ссылку на соцсети',
+  add_image_url_label: 'Добавить изображение %s',
+  paste_your_url_label: 'Вставьте свою %s сюда',
+  paste_enter_valid_url_label: 'Вставьте действующий %s на изображение',
+  this_field_cannot_be_empty_label: 'Данное поле не может быть пустым',
+  add_video_url_description:
+    'на мобильных устройствах ваше видео будет заменено обложкой из видео.',
+  edit_button_title_label: 'Отредактировать текст кнопки',
+  my_files_label: 'Мои файлы',
+  stock_images_label: 'Стоковые изображения',
+  create_logo_label: 'Создать логотип',
+  social_label: 'Социальные',
+  glyph_label: 'Глифы',
+  outline_label: 'Контурные',
+  all_label: 'Все',
+  search_label: 'Поиск',
+  online_label: 'Онлайн',
+  offline_label: 'Офлайн',
+  online_offline_status_description_1:
+    'Статус сайта определяет, виден ли сайт в интернете.',
+  online_offline_status_description_2:
+    'Переход в офлайн-режим не приведет к удалению вашего сайта. Вы можете вернуться в онлайн-режим в любое время.',
+  view_my_website_label: 'Просмотреть мой сайт',
+  disconnect_domain_popup_warning_text:
+    'Статус вашего сайта автоматически изменится на %s> на бесплатном поддомене.',
+  disconnect_domain_popup_title: 'Вы уверены, что хотите отключить свой домен?',
+  disconnect_domain_popup_text:
+    'Ваш %s домен больше не подключен к вашему сайту.',
+  want_visitors_see_website_popup_title:
+    'Вы хотите, чтобы ваш сайт был виден посетителям?',
+  want_visitors_see_website_popup_description:
+    'Ваш сайт на данный момент находится в режиме офлайн. Если вы хотите, чтобы ваш сайт был видим для других пользователей, рекомендуем сменить статус сайта на онлайн.',
+  publish_and_go_online_label: 'Опубликовать & перейти в онлайн',
+  publish_and_stay_offline_label: 'Опубликовать & остаться офлайн',
+  ths_website_is_tempr_unavailable_title: 'Данный сайт временно недоступен',
+  please_try_again_later_label: 'Пожалуйста, попробуйте позже',
+  oops_something_went_wrong_text:
+    'Упс, что-то пошло не так. Попробуйте позже или свяжитесь со службой поддержки.',
+  got_it_label: 'Понятно',
+  your_website_is_curr_online_label: 'Ваш сайт уже в статусе онлайн.',
+  are_you_sure_discard_changes_label:
+    'Вы уверены, что хотите отменить изменения?',
+  unsaved_changes_will_be_lost_label:
+    'Любые несохраненные изменения будут утеряны.',
+  congratulations_label: 'Поздравляем!',
+  domain_connect_text: 'Ваш домен подключен к вашему сайту!',
+  domain_connect_description:
+    'Обратите внимание, что для того, чтобы ваш домен стал виден в интернете, может потребоваться до %s.',
+  ok_got_it_label: 'Ок, понятно',
+  free_ssl_cert_disable_switcher_label:
+    'Чтобы добавить SSL-сертификат, подключите домен и убедитесь, что он настроен.',
+  after_connecting_domain_it_may_take_48hrs_label:
+    '%s После подключения сайта может потребоваться до 48 часов, чтобы он стал доступен.',
+  you_have_broken_link_label:
+    'Ваша ссылка нерабочая, пожалуйста, отредактируйте ее',
+  changes_saved_label: 'Изменения сохранены',
+  my_colors_label: 'Мои цвета',
+  add_palette_label: 'Добавить палитру',
+  header_label: 'Шапка',
+  page_settings_note_label_tr1: 'Обратите внимание',
+  page_settings_note_label:
+    '%s Мы будем хранить ваши метаданные до тех пор, пока действует ваш план подписки.',
+  use_the_metadata_label: 'Используйте эти метаданные для всего сайта',
+  delete_page_from_pages_label:
+    'Вы уверены, что хотите удалить страницу %s из своих страниц?',
+  link_popup_select_click_action_label: 'Выберите действие',
+  link_popup_on_which_page_label: 'На какой странице?',
+  link_popup_for_action_label: 'Введите название действия',
+  add_new_palette_label: 'Добавить новую палитру',
+  widget_in_label: 'Нерабочая ссылка messenger',
+  enter_fb_messenger_link_label: 'Введите ссылку Facebook Messenger',
+  reset_changes_widget_settings_description:
+    'Это сбросит настройки Messengers & онлайн-чата на вашем сайте.',
+  scroll_to_component_label: 'Проскролить до компонента',
+  make_phone_call_label: 'Сделать телефонный звонок',
+  open_web_address_label: 'Открыть веб-адрес',
+  open_page_label: 'Открыть страницу',
+  upload_from_computer_label: 'Загрузить с компьютера',
+  choose_from_my_files_label: 'Выбрать из Моих файлов',
+  edit_label: 'Отредактировать',
+  saved_label: 'Сохранено',
+  widgets_messengers_title:
+    'Используйте один из наших мессенджеров или сразу все, чтобы оставаться на связи со своим клиентами',
+  website_name_validation_message:
+    'Название не должно быть длиннее 70 символов',
+  settings_tab_changing_popup_label:
+    'Вы уверены, что хотите покинуть эту закладку?',
+  stay_label: 'Остаться',
+  leave_label: 'Покинуть',
+  subdomain_validation_message_error_label:
+    'Поддомен не должен быть длиннее, чем 32 символа',
+  subdomain_required_symbols_label:
+    'Поддомен может содержать только a-z, 0-9 и (_-)',
+  create_new_a_record_label: 'Создайте новую `A` запись так:',
+  sign_in_your_domain_provider_label:
+    'Войдите в свой аккаунт провайдера домена и найдите настройки DNS',
+  edit_your_records_label: 'Отредактируйте свои %s записи',
+  you_have_no_domain_label: 'У вас нет домена.',
+  invalid_domain_label: 'Недействительный домен',
+  choose_label: 'Выберите',
+  the_server_encountered_internal_err_label:
+    '%s Сервер столкнулся с внутренней ошибкой. Повторите позже.',
+  disconnect_label: 'Отключить',
+  remove_free_ssl_cert_label:
+    'Вы уверены, что хотите удалить бесплатный SSL-сертификат?',
+  after_removing_certificate_you_can_add_label:
+    '%s после удаления сертификата вы можете добавить новый примерно через %s.',
+  domain_congrats_after_connection_label:
+    'Вам необходимо опубликовать свой сайт, чтобы он стал доступен и удалить водяной знак Renderforest.',
+  domain_congrats_after_connection_text: 'Ваш домен подключен к вашему сайту!',
+  page_already_exists_label: 'Данная страница уже существует',
+  enter_valid_url_label: 'Введите действительный URL-адрес',
+  delete_last_component_label: 'Удалить компонент',
+  delete_last_component_text:
+    'Вы уверены, что хотите удалить последний компонент? Это приведет к удалению всей страницы. Вы можете его заменить.',
+  page_deletation_popup_label:
+    'Вы уверены, что хотите удалить страницу %s из своих страниц?',
+  social_url_label: 'Ссылка на соцсети',
+  components_header_category_label:
+    'Пора начать креативить! 🤩 Выберите трендовую шапку для размещения наверху сайта.👇',
+  components_feature_category_label:
+    'Двигайтесь дальше 💃 и воспользуйтесь этими компонентами, чтобы продемонстрировать свои услуги и их преимущества. 💁‍♀️',
+  components_text_category_label:
+    'Добавьте щепотку креатива! 🥰 Добавьте эти уникальные текстовые компоненты и введите столько информации, сколько нужно. ✍️',
+  components_cta_category_label:
+    'Вот! 🌟 Несколько компонентов со ссылками и кнопками. 😎',
+  components_pricing_category_label:
+    'Но для начала — цены. 🤑 Воспользуйтесь этими компоненты, чтобы продемонстрировать прайс-лист.💰',
+  components_team_category_label:
+    'Для лучшей команды! 🤝Добавьте, чтобы представить свою прекрасную команду в лучшем свете. 💁‍♂️',
+  components_testimonial_category_label:
+    'Покажите, какие вы классные.👸 Разместите положительные отзывы с помощью этих компонентов.💬',
+  components_client_category_label:
+    'Вам это может понадобиться! 🙋‍♂️ Разместите логотипы ваших клиентов в знак благодарности.',
+  components_step_category_label:
+    'Шаг 1: ☝️ Используйте эти компоненты, чтобы объяснить, как работает ваш продукт или услуга шаг за шагом.🤓',
+  components_post_category_label:
+    'Блогеры, это для вас! 👩‍💻 Вот несколько компонентов, которые позволят поделиться новостями, советами и лайфхаками.📚',
+  components_slider_category_label:
+    'Пора развлечься! 🤪 Добавьте несколько фотографий в слайдеры, они будут вращаться как карусель.🎡',
+  components_portfolio_category_label:
+    'Ваша фотогалерея уже здесь. 🌠 Покажите лучшие моменты с помощью лучших компонентов.🤩',
+  components_video_category_label:
+    'Хорошая новость: вы можете продвигать свои видео с помощью данных компонентов.🥰',
+  components_music_category_label:
+    'Ту-лу-ла! 👩‍🎤 Воспользуйтесь этими новыми компонентами, чтобы поделиться своей музыкой.🎵',
+  components_faq_category_label:
+    'Псст. 🤫 Вот несколько компонентов для самых популярных вопросов и ответов.🙌',
+  components_email_category_label:
+    'Рассылка важна! 📬 Соберите адреса эл. почты посетителей своего сайта с помощью этих форм.🙋‍♂️‍',
+  components_contact_category_label:
+    'Оставайтесь на связи! 📌 Введите свой адрес эл. почты, номер телефона, место нахождения и другие контактные данные здесь.💌',
+  components_footer_category_label:
+    'Та-дам, почти все! 🥳 Добавьте футер и разместите самые важные ссылки.📎',
+  icons_label: 'Иконки',
+  there_are_no_icons_label: 'Иконок нет.',
+  choose_your_type_label: 'Выберите свой тип просмотра.',
+  add_video_label: 'Добавить видео',
+  new_template_on_created_site_label:
+    'Вы уверены, что хотите применить этот шаблон?',
+  prev_changes_will_be_lost_label:
+    'Все изменения, совершенные ранее, будут утеряны.',
+  select_label: 'Выбрать',
+  select_multiple_components_label: 'Выбрать несколько компонентов',
+  cookie_consent_btn_label: 'Текст кнопки cookie',
+  cookie_consent_text: 'Текст согласия с cookie',
+  cookie_banner_label: 'Баннер файлов cookie',
+  gdpr_banner_label: 'Баннер файлов cookie по GDPR',
+  simple_banner_description:
+    'Добавьте простой cookie баннер, чтобы сообщить пользователям, что вы используете файлы cookie.',
+  gdpr_banner_description:
+    'Воспользуйтесь продвинутым баннером cookie, чтобы обеспечить соответствие требованиям GDPR.',
+  disabled_gdpr_banner_tooltip:
+    'Чтобы активировать простой баннер cookie, необходимо отключить соответствие GDPR.',
+  enable_gdpr_label: 'Включить соответствие GDPR',
+  gdpr_tooltip_text:
+    'Общий регламент по защите данных (GDPR) — это европейский закон о защите данных, который дает посетителям вашего сайта больше контроля над используемыми вами файлами cookie.',
+  gdpr_consent_descriptions:
+    'Чтобы обеспечить соответствие требованиям GDPR, мы рекомендуем включить в баннер ссылки на политику конфиденциальности и настройки файлов cookie.',
+  consent_input_label: 'Текст согласия на использование файлов cookie',
+  consent_default_text:
+    'Данный сайт использует файлы cookie, чтобы улучшить ваш опыт при посещении сайта. Используя наш сайт, вы соглашаетесь с использованием файлов cookie.',
+  disabled_simple_banner_tooltip:
+    'Баннер согласия на использование файлов cookie — это всплывающее окно, которое появляется на сайте при первом посещении сайта пользователем. Запросите разрешение на хранение данных посетителя в его браузере во время использования вашего сайта.',
+  simple_consent_description:
+    'Простой баннер файлов cookie должен включать кнопку согласия и понятный текст по использованию файлов cookie.',
+  consent_textarea_label: 'Текст согласия на использование файлов cookie',
+  accept_btn_input_label: 'Текст кнопки согласия',
+  accept_btn_description:
+    'Кнопка согласия позволяет посетителям вашего сайта дать разрешение на использование файлов cookie, которые вы используете.',
+  accept_btn_label: 'Настройте текст кнопки согласия',
+  privacy_policy_btn_description:
+    'Кнопка политики конфиденциальности содержит ссылку на раздел политики конфиденциальности на вашем сайте.',
+  decline_btn_description:
+    'Кнопка отказа позволяет пользователям отказаться от необязательных файлов cookie.',
+  decline_btn_checkbox_label: 'Добавить кнопку отказа',
+  privacy_policy_checkbox_label: 'Добавить кнопку политики конфиденциальности',
+  privacy_policy_btn_label:
+    'Настройте текст кнопки политики конфиденциальности',
+  decline_btn_label: 'Настройте текст кнопки отказа',
+  privacy_policy_link_label:
+    'Добавить ссылку на кнопку политики конфиденциальности',
+  accept_btn_text: 'Кнопка согласия',
+  privacy_policy_btn_text: 'Кнопка политики конфиденциальности',
+  privacy_policy_btn_tooltip:
+    'Политика конфиденциальности — это юридическое заявление, которое объясняет, какого рода личную информацию вы собираете у посетителей вашего сайта, как вы используете эту информацию и как вы ее храните. Примечание: Вы можете создать раздел политики конфиденциальности на своем сайте с помощью наших компонентов политики конфиденциальности.',
+  settings_btn_text: 'Кнопка настройки файлов cookie',
+  settings_btn_tooltip:
+    'Всплывающее окно настроек cookie позволяет посетителям вашего сайта управлять используемыми вами файлами cookie и устанавливать свои предпочтения в отношении cookie на сайте.',
+  decline_btn_text: 'Кнопка отказа',
+  settings_btn_description:
+    'Кнопка настроек cookie содержит ссылку на всплывающее окно настроек cookie.',
+  settings_btn_label: 'Отредактируйте текст кнопки настроек',
+  customize_popup_btn_label: 'Настроить лейбл',
+  privacy_policy_page_from_website_label: 'Страница вашего сайта',
+  privacy_policy_web_url_label: 'Веб-адрес (URL)',
+  privacy_policy_add_to_footer_tooltip:
+    'Чтобы включить данную опцию, добавьте в свой сайт хотя бы один компонент футера.',
+  privacy_policy_add_to_footer_description:
+    'Это автоматически добавит ссылку на политику конфиденциальности во все футеры вашего сайта. Вы можете вернуться сюда и отредактировать ее в любое время.',
+  privacy_policy_add_to_footer_label:
+    'Добавить ссылку на политику конфиденциальности в компонент футера',
+  confirm_btn_text: 'Подтвердить текст кнопки',
+  description_label: 'Описание',
+  title_label: 'Заголовок',
+  cookie_categories_title: 'Категории файлов cookie',
+  cookie_categories_description:
+    'Настройте текст основной категории файлов cookie ниже.',
+  title_for_cookies_label: 'Заголовок для %s файлов cookie',
+  essential_cookies_tooltip:
+    'Сообщите посетителям своего сайта, что основные файлы cookie необходимы для нормального функционирования сайта. Помните: эти файлы cookie нельзя отключить.',
+  analytics_cookies_tooltip:
+    'Сообщите посетителям своего сайта, что вы используете файлы cookie для аналитики, чтобы улучшить контент и разработать более продвинутые функции, которые улучшат работу сайта.',
+  marketing_cookies_tooltip:
+    'Сообщите посетителям своего сайта, что файлы cookie для маркетинга используются для демонстрации более подходящей для них рекламы и контента.',
+  functional_cookies_tooltip:
+    'Сообщите посетителям своего сайта, что функциональные файлы cookie используются для того, чтобы предоставить пользователям более персонализированные функции.',
+  essential_label: 'Основные',
+  analytics_label: 'Для аналитики',
+  marketing_label: 'Для маркетинга',
+  functional_label: 'Функциональные',
+  customize_cookie_popup_title:
+    'Настройте всплывающее уведомление настроек файлов cookie',
+  customize_cookie_popup_description:
+    'Всплывающее окно настроек cookie помогает посетителям установить предпочтения категорий используемых вами файлов cookie.',
+  apply_label: 'Применить',
+  cancel_label: 'Отмена',
+  sitemap_label: 'Карта сайта',
+  sitemap_description:
+    'Мы автоматически генерируем XML-карту сайта для вашего сайта. Карта сайта обновляется каждый раз, когда вы публикуете свой сайт.',
+  sitemap_button_text: 'View sitemap',
+  sitemap_tooltip_text:
+    'Карта сайта — это дорожная карта вашего сайта, которая помогает поисковым системам индексировать содержимое вашего сайта и находить самые важные страницы.',
+  inactive_sitemap_button_not_published:
+    'Карта сайта доступна для опубликованных сайтов.',
+  inactive_sitemap_button_already_published:
+    'Заново опубликуйте свой сайт, чтобы просмотреть карту сайта.',
+  email_invalid_message: 'Email не действителен',
+  enter_metadata_label: 'Введите метаданные',
+  disabled_subdomain_tooltip_text:
+    'Чтобы активировать бесплатный поддомен, необходимо отключить свой собственный домен.',
+  settings_success_message:
+    'Изменения сохранены. Опубликуйте свой сайт, чтобы просмотреть изменения.',
+  domain_is_already_used_label: 'Домен уже используется.',
+  expired_label: 'Срок истек',
+  expires_label: 'Срок истечет',
+  successfully_enabled: 'Успешно включен',
+  ssl_limit_tooltip_text: 'Вы можете снова добавить сертификат через %s',
+  website_will_be_available_after_publishing_label_tr1: 'Публикации',
+  website_will_be_available_after_publishing_label:
+    'Ваш сайт будет доступен на данном поддомене после %s.',
+  publishing_label: 'Идет публикация',
+  change_your_domain_here_label: 'Измените свой домен тут',
+  disconnect_domain_to_change:
+    'Чтобы изменить свой домен, необходимо сначала отключить текущий домен.',
+  status_change_warning_message:
+    "Статус вашего сайта автоматически изменится на 'онлайн' на бесплатном домене.",
+  livechat_notification_label:
+    '%s Онлайн-чаты не будут нормально функционировать для пользователей, которые отключают файлы cookie.',
+  how_you_want_to_publish_label:
+    'Выберите, как вы хотите опубликовать ваш сайт',
+  website_will_published_with_free_label:
+    'ваш сайт будет опубликован на бесплатном поддомене',
+  invalid_subdomain_label: 'Недействительный поддомен',
+  field_cannot_be_empty_label: 'Данное поле не можете быть пустым',
+  want_to_get_custom_domain_label: 'Хотите подключить свой собственный домен?',
+  my_account_label: 'Мой аккаунт',
+  will_be_saved_on_my_project_label:
+    'ваш сайт будет сохранен в разделе Мои проекты',
+  saving_your_changes_label: 'Идет сохранение изменений...',
+
+  max_char_message: 'Максимальное количество символов %s',
+  widgets_required_field_message: 'Данное поле не может быть пустым.',
+  want_to_get_custom_domain_label: 'Хотите подключить свой собственный домен?',
+  publish_to_see_all_changes_label:
+    'Опубликуйте свой сайт, чтобы просмотреть все изменения.',
+  succesfully_connected_message:
+    'Подключено. Опубликуйте свой сайт, чтобы просмотреть все изменения.',
+  succesfully_disconnected_message:
+    'Отключено. Опубликуйте свой сайт, чтобы просмотреть все изменения.',
+  disconnected_label: 'Отключено',
+
+  save_upto_label: 'Сэкономьте',
+  up_to_label: 'до 60%',
+  settings_checkbox_label: 'Добавить кнопку настроек',
+  customize_settings_checkbox_label: 'Настроить всплывающее окно',
+  essential_cookies_label: 'Основные файлы cookie',
+  analytics_cookies_label: 'Файлы cookie для аналитики',
+  marketing_cookies_label: 'Файлы cookie для маркетинга',
+  functional_cookies_label: 'Функциональные файлы cookie',
+
+  show_cookie_consent_banner:
+    'Показать баннер согласия на использование файлов cookie',
+  this_page_name_already_exists: 'Данное название страницы уже существует',
+  marketing_integrations:
+    '<b>Примечание:</b> Маркетинговые интеграции не будут функционировать должным образом для посетителей, которые отказываются от использования файлов cookie.',
+  saving_your_changes_label: 'Сохранение изменений...',
+  homepage_is_set_as_default:
+    'Метаданные %s установлены по умолчанию для всех страниц.',
+  your_page_descriptiion: 'Описание вашей страницы',
+  you_are_signed_in_with:
+    'Вы вошли в аккаунт %s . Чтобы перейти по этой ссылке, совершите выход.',
+  good_to_see_you_label: 'Приветствуем вас!',
+  before_you_starting_editing:
+    'Если вы собираетесь приступить к редактированию, будьте спокойны, все ваши изменения будут сохранены автоматически.',
+  happy_sitebuilding: 'Работайте над своим сайтом в свое удовольствие!',
+  link_has_expires_on_label: 'Срок действия вашей ссылки истечет %s',
+  select_date_label: 'Выберите дату',
+  select_time_label: 'Выберите время',
+  enter_link_text: 'Введите текст ссылки',
+  required_field_label: 'Необходимо заполнить',
+  please_enter_phone_label: 'Введите номер телефона',
+  phone_input_label: 'Какой у вас номер телефона?',
+  page_chooser_dropdown_label: 'На какой странице?',
+  select_action: 'Выберите действие',
+  recommended_label: 'рекомендуемое',
+  fill_label: 'Растянуть',
+  fit_label: 'По размеру',
+  rotate_label: 'Повернуть',
+  enter_your_appid_label:
+    'Введите скопированный код или введите ID своего приложения',
+  enter_your_chatid_label: 'Введите скопированный код или введите ID чата',
+  enter_your_token_label: 'Введите скопированный код или введите свой токен',
+  please_enter_valid_appid_label: 'Введите действительный ID своего приложения',
+  please_enter_valid_chatid_label: 'Введите действительный ID чата',
+  please_enter_valid_token_label: 'Введите действительный токен',
+  remove_from_website_label: 'Удалить с сайта',
+  disabled_button_tooltip_text:
+    'Чтобы добавить этот онлайн-чат на ваш сайт, пожалуйста, удалите предыдущий.',
+  to_which_component_label: 'К какому компоненту?',
+  select_component_label: 'Выбрать компонент',
+  smaller_grid_label: 'Мелкая сетка',
+  larger_grid: 'Крупная сетка',
+  can_only_one_category:
+    'Имейте в виду, вы можете добавить только один %s компонент.',
+  components_label: 'Компоненты',
+  couldnt_match_search_label:
+    'Извините, мы не смогли найти совпадения с вашим поиском.',
+  discover_newest_templates_label: 'Просмотрите наши новые шаблоны',
+  back_to_label: 'Вернуться к %s',
+  editing_label: 'редактированию',
+  new_website_label: 'Новый сайт',
+  select_any_of_templates_label_tr1: 'шаблонов сайтов',
+  select_any_of_templates_label:
+    'Выберите любой из наших %s и настройте его под свой проект',
+  explore_templates_label: 'Просмотреть шаблоны',
+  or_label: 'или',
+  no_label: 'Нет',
+  Business: 'Бизнес',
+  Lifestyle: 'Образ жизни',
+  Personal: 'Личное',
+  Event: 'Мероприятия',
+  Art: 'Искусство',
+  CV: 'Резюме',
+  Charity: 'Благотворительность',
+  Conference: 'Конференции',
+  Design: 'Дизайн',
+  Education: 'Образование',
+  Festivals: 'Фестивали',
+  Health: 'Здоровье',
+  Music: 'Музыка',
+  Portfolio: 'Портфолио',
+  Religion: 'Религия',
+  Sports: 'Спорт',
+  Wedding: 'Свадьба',
+  Wellness: 'Забота о себе',
+  pricing: 'цены',
+  feature: 'элемент',
+  contact: 'контакты',
+  step: 'шаг',
+  team: 'команда',
+  header: 'заголовок',
+  client: 'клиент',
+  portfolio: 'портфолио',
+  cta: 'призыв к действию',
+  text: 'текст',
+  email: 'email',
+  footer: 'футер',
+  faq: 'часто задаваемые вопросы',
+  slider: 'слайдер',
+  testimonial: 'отзывы',
+  video: 'видео',
+  post: 'пост',
+  music: 'музыка',
+  privacyPolicy: 'Политика конфиденциальности',
+  'Fashion and Beauty': 'Красота и мода',
+  'Non-Profit': 'Некоммерческая организация',
+  'Food and Drink': 'Еда и напитки',
+  'Individual Services': 'Индивидуальные услуги',
+  'Law and Finance': 'Право и финансы',
+  'Marketing and Advertisement': 'Маркетинг и реклама',
+  Photography: 'Фотографирование',
+  'Real Estate and Construction': 'Недвижимость и строительство',
+  'Services and Maintenance': 'Услуги и обслуживание ',
+  'Tech and App': 'Технологии и приложения',
+  'Travel and Hospitality': 'Путешествия и гостеприимство',
+  sorry_we_couldnt_find:
+    'Извините, мы не смогли найти совпадения с вашим поиском.',
+  discover_new_templates_label: 'Просмотрите наши новые шаблоны',
+  all_your_prev_changes_will_be_lost_label:
+    'Вы уверены, что хотите применить этот шаблон?',
+  all_changes_will_be_lost_label:
+    'Все ваши предыдущие изменения будут потеряны.',
+  not_published_tooltip_text:
+    'Сброс изменений будет доступен после публикации.',
+  no_changes_tooltip_text:
+    'Сброс изменений будет активен после внесения изменений.',
+  reset_changes_label: 'Сбросить изменения',
+  status_will_be_available_after_publishing_label:
+    'Статус сайта будет доступен после публикации.',
+  resetting_your_changes_label: 'Идет сброс изменений',
+  website_has_been_successfully_reset:
+    'Изменения на вашем сайте были успешно сброшены.',
+  publish_settings_label: 'Настройки публикации',
+  logo_filter_black_label: 'Черный',
+  logo_filter_white_label: 'Белый',
+  add_social_media_url_label: 'Добавьте ссылки на соцсети',
+  paste_url_here_label: 'Вставьте свою ссылку сюда',
+  add_an_icon_label: 'Добавить иконку',
+  couldnt_find_any_matches_label:
+    'Извините, мы не смогли найти ни одного совпадения.',
+  reset_label: 'Сбросить',
+  website_name_description:
+    'Отредактируйте название своего сайта, чтобы его было проще найти в списке Моих проектов',
+  favicon_label: 'Значок сайта',
+  character_limit_error: 'Название не должно быть длиннее %s символов',
+
+  marketing_integration_notification_message:
+    '%s Маркетинговые интеграции не будут функционировать должным образом для посетителей, которые отказываются от использования файлов cookie.',
+  enter_your_id: 'Введите свой ID',
+  enter_your_property_id: 'Введите ID своего объекта',
+  enter_your_container_id: 'Введите ID своего контейнера',
+  enter_your_adsTxt_content: 'Введите контент для своего Ads.txt',
+  google_tag_manager_tooltip_text:
+    'Google Tag Manager (GTM) позволяет управлять и устанавливать на вашем сайте маркетинговые метки для использования для отслеживания и сбора маркетинговых данных. Найдите или настройте идентификатор контейнера GTM и добавьте его на свой сайт.',
+  facebook_pixel_tooltip_text:
+    'Facebook Pixel - это фрагмент кода, который размещается на сайте для сбора данных и отслеживания действий рекламы в Facebook. Вы можете оформить Facebook Pixel в своем аккаунте Business Manager.',
+
+  sitemap_button_text: 'Просмотреть карту сайта',
+  there_are_no_domains_label: 'К сожалению, доменов нет',
+  ssl_popup_info_label:
+    'после удаления сертификата вы можете добавить новый через',
+  widget_settings_label: 'Настройки виджетов',
+  please_enter_valid_message_link_label:
+    'Введите действительную ссылку на мессенджер',
+
+  expiry_time_label: 'Срок истечения',
+  edit_cookie_settings_title: 'Изменить настройки файлов cookie',
+  start_creation_title: 'Начните создание своего %s',
+  start_creation_title_tr1: 'сайта мечты!',
+  start_creation_sub_title: 'Как вы хотите начать работу?',
+  create_from_scratch_title: 'Создать с нуля',
+  create_from_scratch_description:
+    'Создайте свой сайт с нуля с помощью современных и удобных для использования компонентов',
+  start_with_templates_title: 'Создать с помощью шаблона',
+  start_with_templates_description:
+    'Выберите один из функциональных шаблонов и настройте его',
+  wonder_how_editor_works_label: 'Интересно, как работает наш конструктор?',
+  watch_a_tutorial_label: 'Посмотреть туториал',
+  add_page_label: 'Добавить страницу',
+  type_a_page_name: 'Введите название страницы',
+  add_label: 'Добавить',
+  add_row_label: 'Добавить строку',
+  remove_row_label: 'Удалить строку',
+  page_settings_label: 'Настройки страницы',
+  add_button_label: 'Добавить кнопку',
+  add_video_link: 'Добавьте ссылку на видео',
+  replace_video_label: 'Заменить видео',
+  image_url_label: 'Ссылка на изображение',
+  add_block_label: 'Добавить блок',
+  add_tab_label: 'Добавить вкладку',
+  create_video_label: 'Создать видео',
+  add_item_label: 'Добавить объект',
+  add_slide_label: 'Добавить слайд',
+  add_music_label: 'Добавить музыку',
+  add_spotify_label: 'Добавить ссылку на Spotify',
+  add_soundcloud_label: 'Добавить ссылку на Soundcloud',
+  add_faq_label: 'Добавить Часто задаваемые вопросы',
+  invalid_url_label: 'Недействительная ссылка %s',
+  add_feature_label: 'Добавить элемент',
+  add_location_label: 'Добавить местоположение',
+  add_phone_label: 'Добавить номер телефона',
+  add_email_label: 'Добавить адрес эл. почты',
+  remove_block_label: 'Удалить блок',
+  google_play_label: 'Google play',
+  add_store_label: 'Добавить магазин',
+  add_contact_item_label: 'Добавить контакты',
+  add_input_box_label: 'Добавить поле ввода',
+  type_a_title_here_label: 'Введите заголовок тут',
+  this_field_is_required_label: 'Данное поле обязательно для заполнения',
+  choose_location_popup_label: 'Выберите всплывающее окно для местоположения',
+  search_on_Google_Maps_label: 'Произвести поиск по Google Картам',
+  save_cancel_buttons_label: 'Сохранить кнопку отмены',
+  mockup_components_label: 'Компоненты мокапов',
+  transparency_label: 'Прозрачность',
+  enable_animation_label: 'Включить анимацию',
+  disable_animation_label: 'Отключить анимацию',
+  close_label: 'Закрыть',
+  delete_image_label: 'Удалить изображение',
+  delete_video_label: 'Удалить видео',
+  component_actions_label: 'Действия по компоненту',
+  flip_label: 'Отразить',
+  preview_to_see_changes_label:
+    'Просмотрите в режиме предпросмотра, чтобы увидеть изменения',
+  your_video_will_be_replace_label:
+    'Обратите внимание, что на мобильных устройствах ваше видео будет заменено его превью.',
+  please_enter_valid_video_label: 'Введите действительную ссылку на видео',
+
+  path_name_label: 'Название пути',
+  upload_from_device: 'Загрузить с устройства',
+  choose_an_image_label: 'Выбрать изображение',
+  choose_a_video_label: 'Выбрать видео',
+  connect_a_domain: 'Подключить домен',
+  your_website_will_be_saved: 'Ваш сайт будет сохранен на странице Мои проекты',
+  domains_label: 'Домены',
+  language_label: 'Язык',
+  your_website_will_be_published_with_free_subdomain_title:
+    'Ваш сайт будет опубликован на бесплатном поддомене',
+  edit_your_free_subdomain_label:
+    'Настройте свой бесплатный поддомен Renderforest',
+  use_a_free_subdomain_label:
+    'Воспользуйтесь бесплатным поддоменом Renderforest',
+  take_your_website_to_next_level_label: 'Выведите свой сайт на новый уровень!',
+  do_you_know_website_with_custom_domain_label:
+    'Вы знаете, что сайты с пользовательским доменом легче найти в Googe? Повысьте план подписки, чтобы добавить свой пользовательский домен!',
+  publishing_label: 'Идет публикация...',
+  get_the_best_subscribtion: 'Получите максимум из своего плана подписки',
+  connect_your_branded_domain_label:
+    'Подключите домен своего бренда, чтобы увеличить трафик и улучшить видимость своего сайта.',
+
+  add_this_component_label: 'Добавить этот компонент',
+  confirm_label: 'Подтвердить',
+  preparing_for_preview_label: 'Подготовка превью',
+  select_all_label: 'Выбрать все',
+  change_color_label: 'Изменить цвет',
+  upload_failed_label: 'Загрузка не состоялась',
+  whats_the_web_address_label: 'Какой адрес сайта (URL)?',
+  video_url_label: 'URL видео',
+  image_label: 'Изображение',
+  video_label: 'Видео',
+  logo_label: 'Логотип',
+  social_label: 'Соцсети',
+  link_label: 'Ссылка',
+  soundCloudTrack_label: 'Трек из Soundcloud',
+  spotifyTrack_label: 'Трек из Spotify',
+  spotifyPlaylist_label: 'Плейлист из Spotify',
+  add_logo_url: 'Добавить URL %s',
+  remove_slide_label: 'Удалить слайд',
+  add_quote_label: 'Добавить цитату',
+  add_paragraph_label: 'Добавить абзац',
+  add_list_label: 'Добавить список',
+  add_step_label: 'Добавить этап',
+  add_form_label: 'Добавить форму',
+  add_blocks_label: 'Добавить блок',
+  add_text_block_label: 'Добавить текстовый блок',
+  add_photo_label: 'Добавить фото',
+  previous_label: 'Пред.',
+  next_label: 'След.',
+  this_text_is_required_label:
+    'Данное поле для текста обязательно для заполнения',
+  saving_changes_label: 'Сохранение изменений',
+
+  back_label: 'Назад',
+  animated_label: 'Анимированный',
+  deselect_label: 'Отменить',
+  one_component_selected_label: 'Выбран %s компонент',
+  multiple_components_selected_label: 'Выбрано %s компонента',
+  applying_the_template_label: 'Применение шаблона',
+
+  news_title: 'У нас для вас НОВОСТИ',
+  sorry_we_cant_use_symbols_label:
+    'К сожалению, вы не можете использовать символы ! @ # $ % ^ & * ‘ / ( ) , . ? “ : ; { } | < >',
+  sorry_we_cant_use_label:
+    'К сожалению, вы не можете использовать ! @ # $ % ^ & * ‘ / ( ) , ? “ : ; { } | < >.',
+  slides_label: 'Слайды',
+  customize_the_slides_label: 'Настройте слайды',
+  this_section_willnot_be_in_preview_label:
+    'Этот раздел не будет виден в режиме предпросмотра.',
+  want_to_creat_subdomain_label: 'Хотите создать поддомен?',
+  to_redirect_from_your_root_domain_label:
+    'Для перенаправления с корневого домена на поддомен WWW вы должны иметь запись DNS (запись A или CNAME) для %s и %s',
+  www_option_tooltip_text:
+    'Для перенаправления с корневого домена на поддомен WWW, создайте соответствующие записи %s для вашего DNS.',
+  bold_tooltip_text: 'Жирный',
+  italic_tooltip_text: 'Курсив',
+  underline_tooltip_text: 'Подчеркнутый',
+  link_settings_tooltip_text: 'Настройки ссылки',
+  delete_link_tooltip_text: 'Удалить ссылку',
+  gradient_tooltip_text: 'Градиент',
+  is_no_longer_premium_title: 'Упс, ваш сайт больше не премиум.',
+  is_no_longer_premium_text:
+    'Повысите план и получите доступ к %s с премиальными функциями или продолжите с бесплатным сайтом, утратив весь премиальный контент и функции.',
+  premium_website: 'Премиум-сайт',
+  continue_for_free: 'Продолжить бесплатно',
+  is_no_longer_popup_note:
+    '%s Если вы продолжите с бесплатной подпиской, сайт, который вы опубликовали, больше не будет доступен. Вы можете опубликовать его, чтобы он снова перешел в лайв-режим.',
+  your_website_languages: 'Языки вашего сайта',
+  primary_language_label: 'Основной язык',
+  secondary_languages_label: 'Дополнительные языки',
+  hidden_language_tooltip_text:
+    'Этот язык скрыт. Чтобы сделать его снова видимым, пожалуйста, измените его в настройках сайта.',
+  languages_label: 'Языки',
+  localize_your_website_label:
+    'Локализуйте свой сайт на несколько языков всего в несколько кликов',
+  website_languages_label: 'Языки сайта',
+  website_language_label: 'Язык сайта',
+  website_languages_tooltip_text:
+    'Переключатель языков появится в шапке вашего сайте, как только вы выберете основной и, по крайней мере, еще один язык для вашего сайта. Вы можете редактировать контент на каждом языке в редакторе.',
+  languages_menu_settings_control_tooltip_text: 'Настройки меню',
+  languages_menu_settings_flyout_title: 'Раскладка меню',
+  language_display_layout: 'Отображение языка',
+  full_name_label: 'Название полностью',
+  texts_only_label: 'Только текст',
+  flags_only_label: 'Только флаг',
+  primary_language_description: 'Выберите текущий язык сайта',
+  primary_language_description_already_multilingual:
+    'Это основной язык вашего сайта, он будет отображаться вверху выпадающего меню языков.',
+  secondary_languages_description:
+    'Добавьте по крайней мере один язык, чтобы сделать свой сайт мультиязычным',
+  primary_label: 'Основной',
+  set_primary_label: 'Сделать основным',
+  visible_label: 'Видим',
+  hidden_label: 'Скрыт',
+  restore_label: 'Вернуть',
+  add_language_label: 'Добавить язык',
+  hidden_language_message:
+    '%s язык будет скрыт на вашем сайте в лайв-режиме, но он будет по-прежнему доступен в редакторе. Как только вы завершите настройку, просто сделайте его видимым и опубликуйте свой сайт.',
+  drag_to_move_label: 'Перетащите, чтобы передвинуть',
+  primary_language_change_confirm_label:
+    'Хотите установить %s в качестве основного языка?',
+  primary_language_change_confirm_description:
+    'Весь контент и страницы, связанные с %s, станут основными.',
+  change_label: 'ИЗМЕНИТЬ',
+  are_you_sure_save_changes_label:
+    'Вы уверены, что хотите сохранить изменения?',
+  deleted_language_message:
+    '%s из языкового меню, и весь связанный с ними контент и страницы будут удалены навсегда.',
+  deleted_language_message_tr1: 'Удаленные языки будут убраны',
+  deleted_last_language_message:
+    'Ваш сайт %s, а дополнительные языки будут удалены навсегда вместе со всем связанным с ними контентом и страницами.',
+  deleted_last_language_message_tr1: 'больше не будет мультиязычным',
+  your_website_is_multilingual_now_label: 'Сейчас ваш сайт мультиязычный',
+  you_can_edit_and_translate_label:
+    'Мы продублировали все страницы с контентом основного языка. Вы можете отредактировать и перевести их в редакторе.',
+  upgrade_to_make_multilingual_label:
+    'Повысьте план, чтобы сделать свой сайт мультиязычным',
+  select_from_list_label: 'Выбрать из списка',
+  choose_a_language_label: 'Выберите язык',
+  dropdown_no_results_found_message: 'Не найдено результатов для /%s/',
+  language_label_lowercase: 'язык',
+  add_collage_label: 'Добавить коллаж',
+
+  enter_a_topic_and_get_keywords_list:
+    'Введите название темы и получите список подходящих ключевых слов!',
+  get_keyword: 'Получить ключевые слова',
+  unpin_from_editor: 'Открепить из редактора',
+  pin_to_editor: 'Закрепить в редакторе',
+  semrush_keyword_magic_tool_title: 'Semrush keyword magic tool',
+  keyword_label: 'Keyword',
+  enter_a_keyword_label: 'Enter a keyword',
+  examples_label: 'Examples',
+  searching_label: 'Searching...',
+  you_have_reached_your_daily_limit_label: 'You have reached the daily limit',
+  semrush_keywords_noresults_label:
+    "We couldn't find any data related to your request",
+  keyword_magic_tool_label: 'Keyword magic tool',
+  top_related_keywords_label: 'Top related keywords',
+  more_details_label: 'More details',
+  semrush_sidebar_initial_view_text:
+    'Search for any keyword and get a list of the best results!',
+  paypal_settings_title: 'Настройки PayPal',
+  paypal_email_address_label: 'Адрес эл. почты PayPal *',
+  button_type_label: 'Тип кнопки',
+  button_title_label: 'Текст кнопки *',
+  selling_label: 'Продажа',
+  donating_label: 'Пожертвование',
+  select_the_button_color_label: 'Выберите цвет кнопки',
+  paypal_colors_label: 'Цвета PayPal',
+  product_name_label: 'Название продукта *',
+  product_id_label: 'ID продукта',
+  product_price_label: 'Цена продукта *',
+  currency_label: 'Валюта',
+  product_old_price_label: 'Прежняя цена продукта',
+  shipping_fee_label: 'Стоимость доставки',
+  headline_label: 'Заголовок',
+  organization_name_label: 'Название организации',
+  donation_id: 'ID пожертвования',
+  amount_label: 'Сумма *',
+  let_customers_set_their_own_amount_label:
+    'Позвольте клиентам самим задать сумму',
+  organization_label: 'Организация',
+  type_an_impressive_headline_label: 'Введите эффектный заголовок',
+  please_enter_a_valid_email: 'Введите действующий адрес эл. почты',
+  multilingual_website_label: '%s сайт',
+  multilingual_website_label_tr1: 'Мультиязычный',
+  add_play_button_label: 'Добавить кнопку Play',
+  event_settings: 'Настройки мероприятия',
+  event_label: 'Мероприятие',
+  event_creation_title: 'Приступим к созданию вашего первого мероприятия!',
+  event_creation_subtitle: 'Вам нужно сделать всего лишь несколько шагов',
+  event_creation_step1: 'Добавьте компонент RSVP',
+  event_creation_step2: 'Настройте детали вашего мероприятия',
+  event_creation_step3: 'Поделитесь им с вашими гостями',
+  create_today_label: 'Создайте сегодня',
+  event_rsvp_label: 'RSVP мероприятия',
+  event_rsvp_comp_category_description:
+    'Готовы к вечеринке? Пригласите гостей на ваше мероприятие, благодаря этим тонким компонентам подтверждения на приглашение.',
+  event_details_label: 'Детали',
+  event_popups_label: 'Всплывающие окна',
+  event_forms_label: 'Формы',
+  event_settings_label: 'Настройки',
+  event_guest_list_label: 'Список гостей',
+  event_translation_label: 'Перевод',
+  download_label: 'Загрузить',
+  download_csv_popup_title: 'Загрузить CSV файл',
+  download_csv_popup_description:
+    'Люди откликнулись на ваше мероприятие на разных языках сайта. Выберите, какой из них вы хотите загрузить.',
+  guests_count_label: '%s гости',
+  event_settings_subtitle:
+    'Здесь вы можете управлять настройками вашего мероприятия, настроить статус и многое другое.',
+  registration_status_title: 'Статус регистрации',
+  registration_status_subtitle:
+    'Решите, будет ли регистрация на ваше мероприятие открытой или закрытой.',
+  open_label: 'Открыть',
+  email_notifications_title: 'Уведомления по электронной почте',
+  email_notifications_subtitle:
+    'Выберите, хотите ли получать уведомления об ответах на ваше мероприятие.',
+  event_notifications_allowed_label: 'Да, хочу',
+  event_notifications_disallowed_label: 'Нет, не хочу',
+  guest_number_label: 'Сколько гостей может присутствовать?',
+  delete_event_title: 'Удалить мероприятие',
+  delete_event_subtitle:
+    'Удалить ваше мероприятие и все связанные с ним данные навсегда. ',
+  yes_label: 'Да',
+  registration_closed_label: 'Регистрация закрыта',
+  yes_description:
+    'Это сообщение будет отображаться для тех, кто принял приглашение.',
+  no_description:
+    ' Это сообщение будет отображаться для тех, кто отклонил приглашение.',
+  add_a_button_to_create_a_calendar_event:
+    'Добавить кнопку для создания календаря мероприятия',
+  paragraph_label: 'Заметки....',
+  registration_popups_title: 'Всплывающие окна регистрации',
+  registration_popups_subtitle:
+    ' Всплывающие окна будут отображаться, когда ваши гости отправят свои ответы.',
+  event_details_title: 'Детали мероприятия',
+  event_details_subtitle:
+    'Детали мероприятия-это место, где вы предоставляете всю необходимую информацию о мероприятии вашим посетителям.',
+  event_forms_subtitle:
+    'Настройте регистрационную форму, добавьте поля, флажки и многое другое.',
+  time_zone_label: 'Часовой пояс',
+  date_label: 'Дата',
+  time_label: 'Время',
+  add_end_date_label: 'Добавить дату окончания',
+  name_of_the_venue_label: 'Название заведения',
+  address_on_the_map_label: 'Адрес на карте',
+  rsvp_button_title: 'Название кнопки RSVP',
+  rsvp_option_label: 'Опции RSVP',
+  contact_form_title: 'Контактные данные',
+  first_name_input_title_label: 'Поле для ввода имени',
+  last_name_input_title_label: 'Поле для ввода фамилии',
+  email_input_title_label: 'Поле для ввода электронной почты',
+  add_phone_number_label: 'Добавьте номер телефона',
+  phone_number_input_title_label: 'Поле для ввода номера телефона',
+  make_phone_required_label: 'Сделать номер телефона обязательным',
+  make_this__field_required_label: 'Сделать это поле обязательным',
+  additional_guest_option_label: 'Дополнительные гости',
+  max_guests_label: 'Максимальное количество гостей',
+  link_button_title: 'Название кнопки ссылки',
+  additional_fields_tooltip:
+    'Этот раздел позволит вашему гостю указать дополнительную информацию',
+  add_field_label: '+ добавить вопрос',
+  question_title_label: 'Вопрос',
+  response_type_label: 'Тип ответа',
+  answer_label: 'Ответ %s',
+  enter_a_question_text: 'Введите вопрос',
+  additional_field_label: 'Дополнительное поле %s',
+  add_answer_label: '+ Добавить ответ',
+  enter_a_answer_text: 'Введите ответ',
+  event_text_input_label: 'Введите текст',
+  event_checkbox_label: 'Чекбокс (несколько вариантов)',
+  event_radio_label: 'Радиокнопка (один выбор)',
+  add_card_cover_image_label: 'Добавить обложку открытки',
+  yes_title_label: "'Да' Заголовок",
+  yes_paragraph_label: "Параграф 'Да'.....",
+  yes_button_label: "Параграф 'Да.....'",
+  no_title_label: "Заголовок 'Нет'",
+  no_paragraph_label: "Параграф 'Нет'",
+  closed_title_label: "Заголовок 'Регистрация закрыта'",
+  closed_paragraph_label: "Параграф 'Регистрация закрыта'",
+  rsvp_option_title: 'Заголовок Опции RSVP',
+  first_name_label: 'Имя',
+  last_name_label: 'Фамилия',
+  email_label: 'Электронная почта',
+  phone_label: 'Номер телефона',
+  link_button_label: 'Кнопка Ссылка',
+  submit_button_title: 'Кнопка Отправить',
+  submit_button_label: 'Название кнопки Отправить',
+  your_text_label: 'Ваш текст',
+  make_required_label: 'Сделать обязательным',
+  remove_required_label: 'Удалить обязательное поле',
+  no_rsvp_component_message:
+    'Ваш %s веб-сайт не содержит %s. Вы можете его добавить из списка компонентов',
+  rsvp_component_label: 'Компонент RSVP',
+  event_settings_notifications_tooltip:
+    'Вы можете добавить адрес вашей электронной почты из настроек веб-сайта, если вы этого еще не сделали.',
+  event_settings_registration_tooltip:
+    'Лимит регистрации включает ‘Да’ и ‘Нет’.',
+  rsvp_option_tooltip:
+    "В этом разделе ваши гости могут указать, придут они или нет. Если эта опция отключена, все ответы будут автоматически рассматриваться как 'Да'.",
+  contact_form_tooltip:
+    'В этом разделе ваш гость может указать свои контактные данные.',
+  additional_guest_option_tooltip:
+    'Этот раздел позволяет вашему гостю добавить дополнительных гостей.',
+  additional_question_tooltip:
+    'В этом разделе ваш гость может предоставить дополнительную инфформацию.',
+  delete_event_message_label:
+    'Пожалуйста, опубликуйте свой веб-сайт, чтобы увидеть все изменения.',
+  manage_form_tooltip: 'Управление формой',
+  additional_questions_label: 'Дополнительные вопросы',
+  question_label: 'Дополнительный вопрос %s',
+  registration_limit_subtitle: 'Установите максимальное количество RSVP.',
+  remove_guest_label: 'Удалить гостя',
+  lang_label: 'Язык',
+  rsvp_label: 'RSVP',
+  actions_label: 'Действия',
+  contacts_label: 'Контакты',
+  additional_guests_label: 'Дополнительные гости',
+  more_information_label: 'Больше информации',
+  add_guest_label: 'Добавить гостя',
+  download_csv_label: 'Загрузить CSV',
+  search_name_label: 'Найти имя',
+  all_guests_label: 'Все гости',
+  all_languages_label: 'Все языки',
+  guest_list_upgrade_text: 'Хотите посмотреть полный список гостей?',
+  no_guests_yet_label: 'Пока нет гостей',
+  no_guest_search_result_text: 'К сожалению, ничего не найдено %s',
+  no_guest_search_result_limitation_text:
+    'К сожалению, ничего не найдено среди %s гостей %s',
+  no_guest_filter_result_text:
+    'К сожалению,с примененным фильтром ничего не найдено',
+  no_guest_filter_result_limitation_text:
+    'К сожалению, с примененным фильтром среди %s гостей ничего не найдено',
+  event_guest_list_subtitle:
+    'Здесь вы можете найти информацию о людях, которые откликнулись на ваше мероприятие.',
+  add_guest_details_label: 'Добавить информацию о госте',
+  guest_details_label: 'Информация о госте',
+  additional_guest_label: 'Дополнительный гость',
+  additional_information_label: 'Дополнительная информация',
+  edit_guest_response_label: 'Изменить ответ гостя',
+  enter_guest_name_placeholder: 'Ввести имя гостя',
+  enter_guest_lastname_placeholder: 'Ввести фамилию гостя',
+  enter_guest_email_placeholder: 'Ввести електронную почту гостя',
+  enter_guest_phone_number_placeholder: 'Ввести номер телефона гостя',
+  enter_answer_placeholder: 'Ввести ответ',
+  please_publish_your_website_to_add_guests:
+    'Пожалуйста, опубликуйте ваш веб-сайт, чтобы добавить гостей.',
+  delete_event_confirmation_title:
+    'Вы уверенны, что хотите удалить свое мероприятие?',
+  delete_event_warning_text:
+    'Ваши %s мероприятия, %s и %s будут удалены навсегда.',
+  details_lowercase_label: 'детали',
+  guest_list_lowercase_label: 'список гостей',
+  business_plan_label: 'Бизнес',
+  rsvp_submissions_count_label: '%s регистрации через RSVP',
+  unlimited_uhd_video_label: '%s UHD 4k видео',
+  unlimited_graphics_label: '%s количество дизайнов высокого качества',
+  branding_guideline_label: 'Руководство по %s',
+  guideline_label: 'брендингу',
+  reseller_license_label: ' Лицензия %s',
+  license_label: 'реселлерa',
+  question_label: 'Вопрос %s',
+  additional_questions_tooltip:
+    'В этом разделе ваш гость может предоставить дополнительную информацию.',
+  registration_limit_label: 'Лимит регистрации',
+  delete_event_message_label:
+    'Ваше мероприятние будет отображаться на вашем веб-сайе, пока вы его не опубликуете.',
+  event_settings_upgrade_title: 'Хотите пригласить больше гостей?',
+  event_settings_upgrade_subtitle: 'превысить лимит',
+  event_translation_subtitle:
+    'Здесь вы можете перевести контент вашего мероприятия на несколько языков.',
+  no_additional_guests: 'Дополнительных гостей нет',
+  no_information: 'Информации нет',
+  please_enter_a_valid_name:
+    'Имя слишком длинное или содержит недопустимые символы',
+  please_enter_a_valid_last_name:
+    'Фамилия слишком длинная или содержит недопустимые символы',
+  invite_unlimited_guests_title: 'Приглашайте неограниченное количество гостей',
+  invite_unlimited_guests_text: 'и пользуйтесь другими преимуществами',
+  yandex_metrica_input_label: 'Введите номер вашего тега',
+  yandex_metrica_tooltip_text:
+    '%s позволяет отслеживать и анализировать поведение посетителей вашего веб-сайта. Найдите или создайте номер тега своего %s аккаунта и добавьте его сюда, чтобы начать работу.',
+  clear_all_label: 'Очистить все',
+  translate_from_label: 'Перевести с',
+  background_style_label: 'Стиль фона',
+  edit_details_label: 'Отредактируйте детали',
+  edit_forms_label: 'Отредактируйте формы',
+  envelope_style_label: 'Стиль Конверта',
+  registration_closed_description:
+    'Это сообщение будет отображаться, если больше нет свободных мест или если вы вручную закрыли регистрацию на вкладке настроек.',
+  show_time_zone_label: 'Показать часовой пояс',
+  confirmation_email_title: 'Электронное письмо с подтверждением',
+  confirmation_email_subtitle:
+    'Отправьте автоматическое электронное письмо гостям, принявшим приглашение',
+  email_upgrade_banner_title: 'Хотите отправить индивидуальные письма гостям?',
+  email_upgrade_banner_paragraph:
+    'Обновите для автоматической рассылки электронных писем',
+  email_settings_title: 'Настройки электронной почты',
+  email_settings_subtitle:
+    'Настройте имя отправителя и добавьте адрес электронной почты для ответа',
+  sender_name_label: 'Имя отправителя',
+  sender_name_description:
+    'Это имя отображается в папке входящих сообщений получателя и помогает узнать отправителя.',
+  reply_to_email_label: 'Ответ на письмо',
+  reply_to_email_description:
+    'Это письмо, которое будут использовать ваши гости для ответа.',
+  email_subject_label: 'Тема письма',
+  greeting_label: 'Приветствие',
+  regret_email_title: 'Письмо с сожалением',
+  regret_email_subtitle:
+    'Отправьте автоматическое письмо гостям, отклонившим приглашение',
+  text_wizard_ai: 'Text Wizard AI',
+  add_scrolling_text_label: 'Добавить скроллинг текст',
+  unlimited_wizard_usages: '%s использование AI wizard',
+  make_multilingual_label: 'Сделать мультиязычным',
+  go_global_go_multilingual_label: 'Перейдите на глобальный, перейдите на %s',
+  go_global_go_multilingual_label_tr1: 'мультиязычный режим',
+  expand_your_audience_by_translating_your_event_label:
+    'Расширьте свою аудиторию, сделав перевод своего мероприятия',
+  set_up_the_languages_of_your_website: 'Настройте языки вашего веб сайта',
+  go_multilingual_description:
+    'Перейдите на мультиязычный режим с помощью нескольких щелчков мыши и вернитесь к переводу вашего мероприятия.',
+  go_multilingual_label: 'Перейти на мультиязычный режим',
+  generate_website_label: 'Создайте веб-сайт',
+  which_category_best_fits_your_business_label:
+    'Какая категория лучше всего подходит для вашего бизнеса?',
+  whats_the_name_of_your_business_label: 'Какое название у вашего бизнеса?',
+  which_style_stands_out_as_your_favorite_label:
+    'Какой стиль вам больше всего нравится?',
+  select_the_category_that_best_suits_your_needs_and_well_tailor_unique_solutions_label:
+    'Выберите категорию, которая лучше всего соответствует вашим потребностям, и мы разработаем уникальные решения.',
+  share_the_name_of_your_business_to_let_us_generate_personalized_content_label:
+    'Поделитесь названием вашего бизнеса, чтобы мы могли генерировать персонализированный контент.',
+  select_your_preferred_style_and_well_craft_the_perfect_blend_of_colors_layout_and_more_label:
+    'Выберите предпочтительный стиль, и мы создадим идеальное сочетание цветов, макета и многого другого',
+  industry_label: 'Промышленность',
+  business_name_label: 'Бизнес-название',
+  style_label: 'Стиль',
+  minimalistic_label: 'Минимализм',
+  elegant_label: 'Элегантность',
+  creative_label: 'Креативный',
+  professional_label: 'Профессиональный',
+  start_page_title: 'Давайте начнем создавать сайт вашей веб-мечты',
+  start_from_scratch_title: 'Начните с нуля',
+  start_from_scratch_subtitle: 'Создайте свой сайт с нуля.',
+  start_with_template_title: 'Начните с шаблона',
+  start_with_template_subtitle: 'Используйте дизайнерские шаблоны.',
+  start_with_ai_title: 'Создайте веб-сайт за несколько секунд',
+  marketing_agency_restaurant_placeholder:
+    'Например, маркетинговое агентство, ресторан...',
+  enter_your_business_name_placeholder: 'Введите название вашего бизнеса',
+  describe_your_business_in_a_few_sentences_placeholder:
+    'Опишите свой бизнес в нескольких предложениях',
+  choosing_style: 'Выбор стиля',
+  generating_content: 'Генерирование контента',
+  picking_images: 'Выбор изображений',
+  finalizing: 'Завершение работы',
+  finishing: 'Завершение',
+  start_with_ai_subtitle:
+    'Позвольте ИИ создать ваш веб-сайт за считанные секунды.',
+  something_went_wrong: 'Что-то пошло не так, попробуйте еще раз',
+  auto_translation_label: 'Автоперевод',
+  translating_label: 'Перевод',
+  translated_label: 'Переведено',
+  auto_translation_description:
+    'Автоматически переводит ваш контент на выбранный язык. Вы можете отредактировать перевод вручную позже.',
+  auto_translation_not_supported_message:
+    'В настоящее время %s не поддерживается для автоперевода. Пожалуйста, переведите ваш контент вручную.',
+  we_are_translating_your_content_message:
+    'Мы переводим ваш контент. Это может занять некоторое время.',
+  fetching_content_message: 'Получение контента',
+  language_translation_error_message:
+    'Перевод для %s не удался. Пожалуйста, попробуйте позже.'
+}
